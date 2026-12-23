@@ -1,0 +1,28 @@
+﻿GRIDSIGHT AI benchmark report
+Images,20,Questions,120,Runs,1
+Methodology,Accuracy excludes request errors. Mock results are simulations.
+
+models,Attempts,Correct,Errors,Accuracy %,Average ms,Mock
+Mock simulator,120,90,0,75.0,0.0,True
+
+categories,Attempts,Correct,Errors,Accuracy %,Average ms,Mock
+connectivity,20,15,0,75.0,0.0,
+multistep,20,11,0,55.0,0.0,
+object,20,19,0,95.0,0.0,
+obstacle,20,16,0,80.0,0.0,
+route,20,14,0,70.0,0.0,
+spatial,20,15,0,75.0,0.0,
+
+difficulties,Attempts,Correct,Errors,Accuracy %,Average ms,Mock
+easy,30,22,0,73.33,0.0,
+medium,30,18,0,60.0,0.0,
+hard,30,25,0,83.33,0.0,
+expert,30,25,0,83.33,0.0,
+
+Failure category,Count
+multistep,9
+route,6
+spatial,5
+connectivity,5
+obstacle,4
+object,1

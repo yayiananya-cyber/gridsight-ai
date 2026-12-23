@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: gridsight-ai
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: GRIDSIGHT_DATABASE_URL
+        value: sqlite:////tmp/gridsight.db
+      - key: GRIDSIGHT_DATA_DIR
+        value: /tmp/gridsight-generated

@@ -1,0 +1,8796 @@
+[
+  {
+    "image": "1000-easy.png",
+    "seed": 1000,
+    "difficulty": "easy",
+    "scene": {
+      "version": 1,
+      "seed": 1000,
+      "difficulty": "easy",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 439,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 658,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 439,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 658,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 439,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 658,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 439,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 658,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 249,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 219,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 252,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 249,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 219,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 252,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 463,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 548,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 314,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many emergency exits are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "exit"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room B to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room B",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room A to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room A",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room A",
+          "J1",
+          "J2",
+          "J3",
+          "J4",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J7 and J8 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J7",
+          "b": "J8"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many exits can Room F reach using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "exit_count",
+          "room": "Room F"
+        },
+        "answer": 2,
+        "method": "BFS exit count"
+      },
+      {
+        "text": "Travel from Room F to Exit B via J6. List the shortest route for each leg, in order. Break ties alphabetically by node sequence.",
+        "category": "multistep",
+        "spec": {
+          "kind": "via",
+          "start": "Room F",
+          "end": "Exit B",
+          "via": "J6"
+        },
+        "answer": [
+          "Room F",
+          "J6",
+          "J2",
+          "J3",
+          "J4",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra per leg and NetworkX distance cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1001-medium.png",
+    "seed": 1001,
+    "difficulty": "medium",
+    "scene": {
+      "version": 1,
+      "seed": 1001,
+      "difficulty": "medium",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 415,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 664,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 415,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 664,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 415,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 664,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 415,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 664,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 225,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 249,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 246,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 225,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 249,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 246,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 439,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 688,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 302,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 302,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many rooms are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "room"
+        },
+        "answer": 8,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room D to the left or right of Exit B in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room D",
+          "b": "Exit B"
+        },
+        "answer": "Left",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room D to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room D",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room D",
+          "J4",
+          "J8",
+          "J7",
+          "J6",
+          "J5",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J1 and J5 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J1",
+          "b": "J5"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many open connections directly meet at J2?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "degree",
+          "node": "J2"
+        },
+        "answer": 3,
+        "method": "open edge count"
+      },
+      {
+        "text": "If the connection between J7 and J8 were closed, how many exits could Room B reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room B",
+          "a": "J7",
+          "b": "J8"
+        },
+        "answer": 1,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1002-hard.png",
+    "seed": 1002,
+    "difficulty": "hard",
+    "scene": {
+      "version": 1,
+      "seed": 1002,
+      "difficulty": "hard",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 385,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 558,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 726,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 190,
+          "y": 362,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 385,
+          "y": 362,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 558,
+          "y": 362,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 726,
+          "y": 362,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 910,
+          "y": 362,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 385,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 558,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 726,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 385,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 558,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 726,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 385,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 558,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 726,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 362,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 362,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 195,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J6",
+          "weight": 87,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 173,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J7",
+          "weight": 87,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 168,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J8",
+          "weight": 87,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J9",
+          "weight": 87,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J10",
+          "weight": 87,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 195,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J11",
+          "weight": 103,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 173,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J12",
+          "weight": 103,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 168,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J13",
+          "weight": 103,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J14",
+          "weight": 103,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J15",
+          "weight": 103,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 195,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J13",
+          "weight": 173,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 168,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J11",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J12",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J6",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J10",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 750,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 582,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 642,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 818,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 287,
+          "y": 318
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many stair symbols are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "stairs"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Which exit is closest to Room E in a straight line?",
+        "category": "spatial",
+        "spec": {
+          "kind": "nearest",
+          "room": "Room E"
+        },
+        "answer": "Exit B",
+        "method": "Euclidean distance"
+      },
+      {
+        "text": "What is the shortest traversable route from Room F to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room F",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room F",
+          "J11",
+          "J6",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J9 and J14 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J9",
+          "b": "J14"
+        },
+        "answer": "Yes",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many exits can Room G reach using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "exit_count",
+          "room": "Room G"
+        },
+        "answer": 2,
+        "method": "BFS exit count"
+      },
+      {
+        "text": "If the connection between J5 and J10 were closed, how many exits could Room C reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room C",
+          "a": "J5",
+          "b": "J10"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1003-expert.png",
+    "seed": 1003,
+    "difficulty": "expert",
+    "scene": {
+      "version": 1,
+      "seed": 1003,
+      "difficulty": "expert",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 347,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 495,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 627,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 762,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 190,
+          "y": 381,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 347,
+          "y": 381,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 495,
+          "y": 381,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 627,
+          "y": 381,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 762,
+          "y": 381,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 910,
+          "y": 381,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 347,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 495,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J16": {
+          "x": 627,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J17": {
+          "x": 762,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J18": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 347,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 495,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 627,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 762,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 347,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 495,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 627,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room K": {
+          "x": 762,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room L": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 381,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 381,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 157,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J7",
+          "weight": 106,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 148,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J8",
+          "weight": 106,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 132,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J9",
+          "weight": 106,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 135,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J10",
+          "weight": 106,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 148,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J11",
+          "weight": 106,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J12",
+          "weight": 106,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 157,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J13",
+          "weight": 84,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 148,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J14",
+          "weight": 84,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 132,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J15",
+          "weight": 84,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J11",
+          "weight": 135,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J16",
+          "weight": 84,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 148,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J17",
+          "weight": 84,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J18",
+          "weight": 84,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 157,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 148,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J15",
+          "b": "J16",
+          "weight": 132,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J16",
+          "b": "J17",
+          "weight": 135,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J17",
+          "b": "J18",
+          "weight": 148,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": true,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J16",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room K",
+          "b": "J17",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room L",
+          "b": "J18",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J7",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J12",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 786,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 371,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 519,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 694,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 268,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 268,
+          "y": 328
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many stair symbols are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "stairs"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room J to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room J",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room L to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room L",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room L",
+          "J18",
+          "J17",
+          "J16",
+          "J15",
+          "J14",
+          "J8",
+          "J7",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J11 and J12 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J11",
+          "b": "J12"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "Is Exit A reachable from Room K using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room K",
+          "end": "Exit A"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "Travel from Room H to Exit B via J16. List the shortest route for each leg, in order. Break ties alphabetically by node sequence.",
+        "category": "multistep",
+        "spec": {
+          "kind": "via",
+          "start": "Room H",
+          "end": "Exit B",
+          "via": "J16"
+        },
+        "answer": [
+          "Room H",
+          "J14",
+          "J15",
+          "J16",
+          "J17",
+          "J18",
+          "J12",
+          "Exit B"
+        ],
+        "method": "Dijkstra per leg and NetworkX distance cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1004-easy.png",
+    "seed": 1004,
+    "difficulty": "easy",
+    "scene": {
+      "version": 1,
+      "seed": 1004,
+      "difficulty": "easy",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 438,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 658,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 438,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 658,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 438,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 658,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 438,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 658,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 248,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 220,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 252,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 248,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 220,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 252,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 682,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 314,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 314,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many emergency exits are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "exit"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room C to the left or right of Exit B in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room C",
+          "b": "Exit B"
+        },
+        "answer": "Left",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room D to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room D",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room D",
+          "J4",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J1 and J2 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J1",
+          "b": "J2"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many open connections directly meet at J8?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "degree",
+          "node": "J8"
+        },
+        "answer": 4,
+        "method": "open edge count"
+      },
+      {
+        "text": "If the connection between J1 and J2 were closed, how many exits could Room H reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room H",
+          "a": "J1",
+          "b": "J2"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1005-medium.png",
+    "seed": 1005,
+    "difficulty": "medium",
+    "scene": {
+      "version": 1,
+      "seed": 1005,
+      "difficulty": "medium",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 442,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 677,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 442,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 677,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 442,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 677,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 442,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 677,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 252,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 235,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 233,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 252,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 235,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 233,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 701,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 316,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 316,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many emergency exits are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "exit"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room B to the left or right of Exit B in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room B",
+          "b": "Exit B"
+        },
+        "answer": "Left",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room D to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room D",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room D",
+          "J4",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "How many connections are marked with a red blockage symbol?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked_count"
+        },
+        "answer": 3,
+        "method": "blocked edge count"
+      },
+      {
+        "text": "Is Exit B reachable from Room E using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room E",
+          "end": "Exit B"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "If the connection between J6 and J7 were closed, how many exits could Room H reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room H",
+          "a": "J6",
+          "b": "J7"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1006-hard.png",
+    "seed": 1006,
+    "difficulty": "hard",
+    "scene": {
+      "version": 1,
+      "seed": 1006,
+      "difficulty": "hard",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 374,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 535,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 726,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 190,
+          "y": 372,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 374,
+          "y": 372,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 535,
+          "y": 372,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 726,
+          "y": 372,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 910,
+          "y": 372,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 374,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 535,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 726,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 374,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 535,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 726,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 374,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 535,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 726,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 372,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 372,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J6",
+          "weight": 97,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 161,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J7",
+          "weight": 97,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 191,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J8",
+          "weight": 97,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J9",
+          "weight": 97,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J10",
+          "weight": 97,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J11",
+          "weight": 93,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 161,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J12",
+          "weight": 93,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 191,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J13",
+          "weight": 93,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J14",
+          "weight": 93,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J15",
+          "weight": 93,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J13",
+          "weight": 161,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 191,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 184,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J11",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J12",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J6",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J10",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 559,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 750,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 818,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 282,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 282,
+          "y": 323
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many rooms are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "room"
+        },
+        "answer": 10,
+        "method": "scene object count"
+      },
+      {
+        "text": "Which exit is closest to Room I in a straight line?",
+        "category": "spatial",
+        "spec": {
+          "kind": "nearest",
+          "room": "Room I"
+        },
+        "answer": "Exit B",
+        "method": "Euclidean distance"
+      },
+      {
+        "text": "What is the shortest traversable route from Room D to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room D",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room D",
+          "J4",
+          "J9",
+          "J10",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "How many connections are marked with a red blockage symbol?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked_count"
+        },
+        "answer": 5,
+        "method": "blocked edge count"
+      },
+      {
+        "text": "Is Exit A reachable from Room B using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room B",
+          "end": "Exit A"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "If the connection between J12 and J13 were closed, how many exits could Room G reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room G",
+          "a": "J12",
+          "b": "J13"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1007-expert.png",
+    "seed": 1007,
+    "difficulty": "expert",
+    "scene": {
+      "version": 1,
+      "seed": 1007,
+      "difficulty": "expert",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 318,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 471,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 623,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 759,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 190,
+          "y": 365,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 318,
+          "y": 365,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 471,
+          "y": 365,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 623,
+          "y": 365,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 759,
+          "y": 365,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 910,
+          "y": 365,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 318,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 471,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J16": {
+          "x": 623,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J17": {
+          "x": 759,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J18": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 318,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 471,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 623,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 759,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 318,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 471,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 623,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room K": {
+          "x": 759,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room L": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 365,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 365,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 128,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J7",
+          "weight": 90,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 153,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J8",
+          "weight": 90,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 152,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J9",
+          "weight": 90,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J10",
+          "weight": 90,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 151,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J11",
+          "weight": 90,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J12",
+          "weight": 90,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 128,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J13",
+          "weight": 100,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 153,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J14",
+          "weight": 100,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 152,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J15",
+          "weight": 100,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J11",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J16",
+          "weight": 100,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 151,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J17",
+          "weight": 100,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J18",
+          "weight": 100,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 128,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 153,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J15",
+          "b": "J16",
+          "weight": 152,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J16",
+          "b": "J17",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J17",
+          "b": "J18",
+          "weight": 151,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J16",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room K",
+          "b": "J17",
+          "weight": 170,
+          "blocked": true,
+          "kind": "door"
+        },
+        {
+          "a": "Room L",
+          "b": "J18",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J7",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J12",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 495,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 783,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 934,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 394,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 254,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 254,
+          "y": 320
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many emergency exits are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "exit"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room F to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room F",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room E to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room E",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room E",
+          "J5",
+          "J11",
+          "J10",
+          "J9",
+          "J8",
+          "J7",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J4 and J5 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J4",
+          "b": "J5"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many open connections directly meet at J12?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "degree",
+          "node": "J12"
+        },
+        "answer": 3,
+        "method": "open edge count"
+      },
+      {
+        "text": "If the connection between J3 and J4 were closed, how many exits could Room G reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room G",
+          "a": "J3",
+          "b": "J4"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1008-easy.png",
+    "seed": 1008,
+    "difficulty": "easy",
+    "scene": {
+      "version": 1,
+      "seed": 1008,
+      "difficulty": "easy",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 445,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 680,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 445,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 680,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 445,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 680,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 445,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 680,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 255,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 235,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 230,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 255,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 235,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 230,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 795,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 317,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many rooms are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "room"
+        },
+        "answer": 8,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room A to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room A",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room D to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room D",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room D",
+          "J4",
+          "J3",
+          "J2",
+          "J1",
+          "J5",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J3 and J4 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J3",
+          "b": "J4"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many exits can Room B reach using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "exit_count",
+          "room": "Room B"
+        },
+        "answer": 2,
+        "method": "BFS exit count"
+      },
+      {
+        "text": "Travel from Room B to Exit B via J4. List the shortest route for each leg, in order. Break ties alphabetically by node sequence.",
+        "category": "multistep",
+        "spec": {
+          "kind": "via",
+          "start": "Room B",
+          "end": "Exit B",
+          "via": "J4"
+        },
+        "answer": [
+          "Room B",
+          "J2",
+          "J3",
+          "J4",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra per leg and NetworkX distance cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1009-medium.png",
+    "seed": 1009,
+    "difficulty": "medium",
+    "scene": {
+      "version": 1,
+      "seed": 1009,
+      "difficulty": "medium",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 423,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 652,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 423,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 652,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 423,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 652,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 423,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 652,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 233,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 229,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 258,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 233,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 229,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 258,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 934,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 306,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 306,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many emergency exits are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "exit"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Which exit is closest to Room H in a straight line?",
+        "category": "spatial",
+        "spec": {
+          "kind": "nearest",
+          "room": "Room H"
+        },
+        "answer": "Exit B",
+        "method": "Euclidean distance"
+      },
+      {
+        "text": "What is the shortest traversable route from Room D to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room D",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room D",
+          "J4",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J4 and J8 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J4",
+          "b": "J8"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many exits can Room E reach using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "exit_count",
+          "room": "Room E"
+        },
+        "answer": 2,
+        "method": "BFS exit count"
+      },
+      {
+        "text": "If the connection between J1 and J2 were closed, how many exits could Room B reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room B",
+          "a": "J1",
+          "b": "J2"
+        },
+        "answer": 0,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1010-hard.png",
+    "seed": 1010,
+    "difficulty": "hard",
+    "scene": {
+      "version": 1,
+      "seed": 1010,
+      "difficulty": "hard",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 367,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 566,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 717,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 190,
+          "y": 371,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 367,
+          "y": 371,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 566,
+          "y": 371,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 717,
+          "y": 371,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 910,
+          "y": 371,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 367,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 566,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 717,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 367,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 566,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 717,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 367,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 566,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 717,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 371,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 371,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 177,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J6",
+          "weight": 96,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 199,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J7",
+          "weight": 96,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 151,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J8",
+          "weight": 96,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 193,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J9",
+          "weight": 96,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J10",
+          "weight": 96,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 177,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J11",
+          "weight": 94,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 199,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J12",
+          "weight": 94,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 151,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J13",
+          "weight": 94,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 193,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J14",
+          "weight": 94,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J15",
+          "weight": 94,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 177,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J13",
+          "weight": 199,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 151,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 193,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J11",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J12",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J6",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J10",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 590,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 741,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 466,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 278,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 278,
+          "y": 323
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many stair symbols are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "stairs"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Which exit is closest to Room B in a straight line?",
+        "category": "spatial",
+        "spec": {
+          "kind": "nearest",
+          "room": "Room B"
+        },
+        "answer": "Exit A",
+        "method": "Euclidean distance"
+      },
+      {
+        "text": "What is the shortest traversable route from Room D to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room D",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room D",
+          "J4",
+          "J5",
+          "J10",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J11 and J12 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J11",
+          "b": "J12"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many exits can Room C reach using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "exit_count",
+          "room": "Room C"
+        },
+        "answer": 2,
+        "method": "BFS exit count"
+      },
+      {
+        "text": "If the connection between J5 and J10 were closed, how many exits could Room F reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room F",
+          "a": "J5",
+          "b": "J10"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1011-expert.png",
+    "seed": 1011,
+    "difficulty": "expert",
+    "scene": {
+      "version": 1,
+      "seed": 1011,
+      "difficulty": "expert",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 339,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 476,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 605,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 774,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 190,
+          "y": 363,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 339,
+          "y": 363,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 476,
+          "y": 363,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 605,
+          "y": 363,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 774,
+          "y": 363,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 910,
+          "y": 363,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 339,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 476,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J16": {
+          "x": 605,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J17": {
+          "x": 774,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J18": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 339,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 476,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 605,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 774,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 339,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 476,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 605,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room K": {
+          "x": 774,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room L": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 363,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 363,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 149,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J7",
+          "weight": 88,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 137,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J8",
+          "weight": 88,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 129,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J9",
+          "weight": 88,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 169,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J10",
+          "weight": 88,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J11",
+          "weight": 88,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J12",
+          "weight": 88,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 149,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J13",
+          "weight": 102,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 137,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J14",
+          "weight": 102,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 129,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J15",
+          "weight": 102,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J11",
+          "weight": 169,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J16",
+          "weight": 102,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J17",
+          "weight": 102,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J18",
+          "weight": 102,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 149,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 137,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J15",
+          "b": "J16",
+          "weight": 129,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J16",
+          "b": "J17",
+          "weight": 169,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J17",
+          "b": "J18",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J16",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room K",
+          "b": "J17",
+          "weight": 170,
+          "blocked": true,
+          "kind": "door"
+        },
+        {
+          "a": "Room L",
+          "b": "J18",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J7",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J12",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 500,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 798,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 363,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 934,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 264,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 540,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 264,
+          "y": 319
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many rooms are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "room"
+        },
+        "answer": 12,
+        "method": "scene object count"
+      },
+      {
+        "text": "Which exit is closest to Room E in a straight line?",
+        "category": "spatial",
+        "spec": {
+          "kind": "nearest",
+          "room": "Room E"
+        },
+        "answer": "Exit B",
+        "method": "Euclidean distance"
+      },
+      {
+        "text": "What is the shortest traversable route from Room J to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room J",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room J",
+          "J16",
+          "J10",
+          "J11",
+          "J12",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J15 and J16 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J15",
+          "b": "J16"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "Is Exit B reachable from Room E using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room E",
+          "end": "Exit B"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "Travel from Room C to Exit B via J3. List the shortest route for each leg, in order. Break ties alphabetically by node sequence.",
+        "category": "multistep",
+        "spec": {
+          "kind": "via",
+          "start": "Room C",
+          "end": "Exit B",
+          "via": "J3"
+        },
+        "answer": [
+          "Room C",
+          "J3",
+          "J9",
+          "J10",
+          "J11",
+          "J12",
+          "Exit B"
+        ],
+        "method": "Dijkstra per leg and NetworkX distance cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1012-easy.png",
+    "seed": 1012,
+    "difficulty": "easy",
+    "scene": {
+      "version": 1,
+      "seed": 1012,
+      "difficulty": "easy",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 433,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 662,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 433,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 662,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 433,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 662,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 433,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 662,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 243,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 229,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 248,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 243,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 229,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 248,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 457,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 786,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 311,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many fire extinguishers are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "extinguisher"
+        },
+        "answer": 1,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room D to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room D",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room H to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room H",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room H",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J2 and J6 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J2",
+          "b": "J6"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many exits can Room B reach using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "exit_count",
+          "room": "Room B"
+        },
+        "answer": 2,
+        "method": "BFS exit count"
+      },
+      {
+        "text": "If the connection between J2 and J3 were closed, how many exits could Room A reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room A",
+          "a": "J2",
+          "b": "J3"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1013-medium.png",
+    "seed": 1013,
+    "difficulty": "medium",
+    "scene": {
+      "version": 1,
+      "seed": 1013,
+      "difficulty": "medium",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 443,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 668,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 443,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 668,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 443,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 668,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 443,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 668,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 253,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 225,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 242,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 253,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 225,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 242,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 692,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 789,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 316,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many rooms are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "room"
+        },
+        "answer": 8,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room G to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room G",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room C to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room C",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room C",
+          "J3",
+          "J2",
+          "J6",
+          "J5",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J1 and J5 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J1",
+          "b": "J5"
+        },
+        "answer": "Yes",
+        "method": "edge inspection"
+      },
+      {
+        "text": "Is Exit A reachable from Room D using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room D",
+          "end": "Exit A"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "If the connection between J2 and J3 were closed, how many exits could Room C reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room C",
+          "a": "J2",
+          "b": "J3"
+        },
+        "answer": 1,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1014-hard.png",
+    "seed": 1014,
+    "difficulty": "hard",
+    "scene": {
+      "version": 1,
+      "seed": 1014,
+      "difficulty": "hard",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 384,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 532,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 727,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 190,
+          "y": 366,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 384,
+          "y": 366,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 532,
+          "y": 366,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 727,
+          "y": 366,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 910,
+          "y": 366,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 384,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 532,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 727,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 384,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 532,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 727,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 384,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 532,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 727,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 366,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 366,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 194,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J6",
+          "weight": 91,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 148,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J7",
+          "weight": 91,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 195,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J8",
+          "weight": 91,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 183,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J9",
+          "weight": 91,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J10",
+          "weight": 91,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 194,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J11",
+          "weight": 99,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 148,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J12",
+          "weight": 99,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 195,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J13",
+          "weight": 99,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 183,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J14",
+          "weight": 99,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J15",
+          "weight": 99,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 194,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J13",
+          "weight": 148,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 195,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 183,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J11",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J12",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J6",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J10",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 556,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 934,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 751,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 458,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 287,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 287,
+          "y": 320
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many emergency exits are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "exit"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room F to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room F",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room A to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room A",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room A",
+          "J1",
+          "J6",
+          "J7",
+          "J8",
+          "J9",
+          "J10",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J7 and J8 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J7",
+          "b": "J8"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many exits can Room J reach using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "exit_count",
+          "room": "Room J"
+        },
+        "answer": 2,
+        "method": "BFS exit count"
+      },
+      {
+        "text": "Travel from Room J to Exit A via J14. List the shortest route for each leg, in order. Break ties alphabetically by node sequence.",
+        "category": "multistep",
+        "spec": {
+          "kind": "via",
+          "start": "Room J",
+          "end": "Exit A",
+          "via": "J14"
+        },
+        "answer": [
+          "Room J",
+          "J15",
+          "J14",
+          "J13",
+          "J12",
+          "J7",
+          "J6",
+          "Exit A"
+        ],
+        "method": "Dijkstra per leg and NetworkX distance cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1015-expert.png",
+    "seed": 1015,
+    "difficulty": "expert",
+    "scene": {
+      "version": 1,
+      "seed": 1015,
+      "difficulty": "expert",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 322,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 479,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 635,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 781,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 190,
+          "y": 380,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 322,
+          "y": 380,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 479,
+          "y": 380,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 635,
+          "y": 380,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 781,
+          "y": 380,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 910,
+          "y": 380,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 322,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 479,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J16": {
+          "x": 635,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J17": {
+          "x": 781,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J18": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 322,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 479,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 635,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 781,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 322,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 479,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 635,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room K": {
+          "x": 781,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room L": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 380,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 380,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 132,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J7",
+          "weight": 105,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 157,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J8",
+          "weight": 105,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 156,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J9",
+          "weight": 105,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 146,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J10",
+          "weight": 105,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 129,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J11",
+          "weight": 105,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J12",
+          "weight": 105,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 132,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J13",
+          "weight": 85,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 157,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J14",
+          "weight": 85,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 156,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J15",
+          "weight": 85,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J11",
+          "weight": 146,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J16",
+          "weight": 85,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 129,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J17",
+          "weight": 85,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J18",
+          "weight": 85,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 132,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 157,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J15",
+          "b": "J16",
+          "weight": 156,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J16",
+          "b": "J17",
+          "weight": 146,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J17",
+          "b": "J18",
+          "weight": 129,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": true,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J16",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room K",
+          "b": "J17",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room L",
+          "b": "J18",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J7",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J12",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 503,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 659,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 934,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 805,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 708,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 557,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 256,
+          "y": 327
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many fire extinguishers are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "extinguisher"
+        },
+        "answer": 4,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room G to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room G",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room J to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room J",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room J",
+          "J16",
+          "J17",
+          "J18",
+          "J12",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J10 and J16 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J10",
+          "b": "J16"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "Is Exit A reachable from Room L using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room L",
+          "end": "Exit A"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "If the connection between J10 and J16 were closed, how many exits could Room E reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room E",
+          "a": "J10",
+          "b": "J16"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1016-easy.png",
+    "seed": 1016,
+    "difficulty": "easy",
+    "scene": {
+      "version": 1,
+      "seed": 1016,
+      "difficulty": "easy",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 435,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 676,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 435,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 676,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 435,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 676,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 435,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 676,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 245,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 241,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 234,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 245,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 241,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 234,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 934,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 793,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 312,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many fire extinguishers are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "extinguisher"
+        },
+        "answer": 1,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room H to the left or right of Exit A in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room H",
+          "b": "Exit A"
+        },
+        "answer": "Right",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room E to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room E",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room E",
+          "J5",
+          "J6",
+          "J7",
+          "J8",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J4 and J8 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J4",
+          "b": "J8"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "Is Exit B reachable from Room A using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room A",
+          "end": "Exit B"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "If the connection between J4 and J8 were closed, how many exits could Room D reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room D",
+          "a": "J4",
+          "b": "J8"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1017-medium.png",
+    "seed": 1017,
+    "difficulty": "medium",
+    "scene": {
+      "version": 1,
+      "seed": 1017,
+      "difficulty": "medium",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 442,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 679,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 442,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 679,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 442,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 679,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 442,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 679,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 465,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 465,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 252,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J5",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 237,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J6",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 231,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J7",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J8",
+          "weight": 190,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 252,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 237,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 231,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J7",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J8",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J5",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J8",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 934,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 703,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 794,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 316,
+          "y": 370
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many fire extinguishers are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "extinguisher"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room C to the left or right of Exit B in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room C",
+          "b": "Exit B"
+        },
+        "answer": "Left",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room A to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room A",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room A",
+          "J1",
+          "J5",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J5 and J6 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J5",
+          "b": "J6"
+        },
+        "answer": "Yes",
+        "method": "edge inspection"
+      },
+      {
+        "text": "Is Exit A reachable from Room C using open connections?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "reachable",
+          "start": "Room C",
+          "end": "Exit A"
+        },
+        "answer": "Yes",
+        "method": "BFS and NetworkX cross-check"
+      },
+      {
+        "text": "Travel from Room F to Exit A via J2. List the shortest route for each leg, in order. Break ties alphabetically by node sequence.",
+        "category": "multistep",
+        "spec": {
+          "kind": "via",
+          "start": "Room F",
+          "end": "Exit A",
+          "via": "J2"
+        },
+        "answer": [
+          "Room F",
+          "J6",
+          "J2",
+          "J1",
+          "J5",
+          "Exit A"
+        ],
+        "method": "Dijkstra per leg and NetworkX distance cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1018-hard.png",
+    "seed": 1018,
+    "difficulty": "hard",
+    "scene": {
+      "version": 1,
+      "seed": 1018,
+      "difficulty": "hard",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 377,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 557,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 718,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 190,
+          "y": 379,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 377,
+          "y": 379,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 557,
+          "y": 379,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 718,
+          "y": 379,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 910,
+          "y": 379,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 377,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 557,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 718,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 377,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 557,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 718,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 377,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 557,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 718,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 379,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 379,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 187,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J6",
+          "weight": 104,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 180,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J7",
+          "weight": 104,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 161,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J8",
+          "weight": 104,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 192,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J9",
+          "weight": 104,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J10",
+          "weight": 104,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J7",
+          "weight": 187,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J11",
+          "weight": 86,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 180,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J12",
+          "weight": 86,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 161,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J13",
+          "weight": 86,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 192,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J14",
+          "weight": 86,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J15",
+          "weight": 86,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 187,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J13",
+          "weight": 180,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 161,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 192,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J11",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J12",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J6",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J10",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 581,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 742,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 283,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 467,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 283,
+          "y": 327
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many stair symbols are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "stairs"
+        },
+        "answer": 2,
+        "method": "scene object count"
+      },
+      {
+        "text": "Is Room G to the left or right of Exit B in the diagram?",
+        "category": "spatial",
+        "spec": {
+          "kind": "relative",
+          "a": "Room G",
+          "b": "Exit B"
+        },
+        "answer": "Left",
+        "method": "horizontal coordinate comparison"
+      },
+      {
+        "text": "What is the shortest traversable route from Room B to Exit B? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room B",
+          "end": "Exit B"
+        },
+        "answer": [
+          "Room B",
+          "J2",
+          "J3",
+          "J4",
+          "J5",
+          "J10",
+          "Exit B"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J14 and J15 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J14",
+          "b": "J15"
+        },
+        "answer": "No",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many open connections directly meet at J7?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "degree",
+          "node": "J7"
+        },
+        "answer": 3,
+        "method": "open edge count"
+      },
+      {
+        "text": "If the connection between J3 and J4 were closed, how many exits could Room B reach?",
+        "category": "multistep",
+        "spec": {
+          "kind": "closure",
+          "room": "Room B",
+          "a": "J3",
+          "b": "J4"
+        },
+        "answer": 2,
+        "method": "BFS after closure and NetworkX cross-check"
+      }
+    ]
+  },
+  {
+    "image": "1019-expert.png",
+    "seed": 1019,
+    "difficulty": "expert",
+    "scene": {
+      "version": 1,
+      "seed": 1019,
+      "difficulty": "expert",
+      "width": 1100,
+      "height": 740,
+      "nodes": {
+        "J1": {
+          "x": 190,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J2": {
+          "x": 318,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J3": {
+          "x": 481,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J4": {
+          "x": 617,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J5": {
+          "x": 754,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J6": {
+          "x": 910,
+          "y": 275,
+          "kind": "junction"
+        },
+        "J7": {
+          "x": 190,
+          "y": 382,
+          "kind": "junction"
+        },
+        "J8": {
+          "x": 318,
+          "y": 382,
+          "kind": "junction"
+        },
+        "J9": {
+          "x": 481,
+          "y": 382,
+          "kind": "junction"
+        },
+        "J10": {
+          "x": 617,
+          "y": 382,
+          "kind": "junction"
+        },
+        "J11": {
+          "x": 754,
+          "y": 382,
+          "kind": "junction"
+        },
+        "J12": {
+          "x": 910,
+          "y": 382,
+          "kind": "junction"
+        },
+        "J13": {
+          "x": 190,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J14": {
+          "x": 318,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J15": {
+          "x": 481,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J16": {
+          "x": 617,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J17": {
+          "x": 754,
+          "y": 465,
+          "kind": "junction"
+        },
+        "J18": {
+          "x": 910,
+          "y": 465,
+          "kind": "junction"
+        },
+        "Room A": {
+          "x": 190,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room B": {
+          "x": 318,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room C": {
+          "x": 481,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room D": {
+          "x": 617,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room E": {
+          "x": 754,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room F": {
+          "x": 910,
+          "y": 105,
+          "kind": "room"
+        },
+        "Room G": {
+          "x": 190,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room H": {
+          "x": 318,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room I": {
+          "x": 481,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room J": {
+          "x": 617,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room K": {
+          "x": 754,
+          "y": 635,
+          "kind": "room"
+        },
+        "Room L": {
+          "x": 910,
+          "y": 635,
+          "kind": "room"
+        },
+        "Exit A": {
+          "x": 48,
+          "y": 382,
+          "kind": "exit"
+        },
+        "Exit B": {
+          "x": 1052,
+          "y": 382,
+          "kind": "exit"
+        }
+      },
+      "edges": [
+        {
+          "a": "J1",
+          "b": "J2",
+          "weight": 128,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J1",
+          "b": "J7",
+          "weight": 107,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J3",
+          "weight": 163,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J2",
+          "b": "J8",
+          "weight": 107,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J4",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J3",
+          "b": "J9",
+          "weight": 107,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J5",
+          "weight": 137,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J4",
+          "b": "J10",
+          "weight": 107,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J6",
+          "weight": 156,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J5",
+          "b": "J11",
+          "weight": 107,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J6",
+          "b": "J12",
+          "weight": 107,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J8",
+          "weight": 128,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J7",
+          "b": "J13",
+          "weight": 83,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J9",
+          "weight": 163,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J8",
+          "b": "J14",
+          "weight": 83,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J10",
+          "weight": 136,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J9",
+          "b": "J15",
+          "weight": 83,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J11",
+          "weight": 137,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J10",
+          "b": "J16",
+          "weight": 83,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J12",
+          "weight": 156,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J11",
+          "b": "J17",
+          "weight": 83,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J12",
+          "b": "J18",
+          "weight": 83,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J13",
+          "b": "J14",
+          "weight": 128,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J14",
+          "b": "J15",
+          "weight": 163,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J15",
+          "b": "J16",
+          "weight": 136,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "J16",
+          "b": "J17",
+          "weight": 137,
+          "blocked": true,
+          "kind": "corridor"
+        },
+        {
+          "a": "J17",
+          "b": "J18",
+          "weight": 156,
+          "blocked": false,
+          "kind": "corridor"
+        },
+        {
+          "a": "Room A",
+          "b": "J1",
+          "weight": 170,
+          "blocked": true,
+          "kind": "door"
+        },
+        {
+          "a": "Room B",
+          "b": "J2",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room C",
+          "b": "J3",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room D",
+          "b": "J4",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room E",
+          "b": "J5",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room F",
+          "b": "J6",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room G",
+          "b": "J13",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room H",
+          "b": "J14",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room I",
+          "b": "J15",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room J",
+          "b": "J16",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room K",
+          "b": "J17",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Room L",
+          "b": "J18",
+          "weight": 170,
+          "blocked": false,
+          "kind": "door"
+        },
+        {
+          "a": "Exit A",
+          "b": "J7",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        },
+        {
+          "a": "Exit B",
+          "b": "J12",
+          "weight": 142,
+          "blocked": false,
+          "kind": "exit"
+        }
+      ],
+      "objects": [
+        {
+          "kind": "extinguisher",
+          "x": 214,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 641,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 342,
+          "y": 245
+        },
+        {
+          "kind": "extinguisher",
+          "x": 505,
+          "y": 245
+        },
+        {
+          "kind": "stairs",
+          "x": 399,
+          "y": 215
+        },
+        {
+          "kind": "stairs",
+          "x": 685,
+          "y": 215
+        },
+        {
+          "kind": "restricted",
+          "x": 254,
+          "y": 328
+        }
+      ]
+    },
+    "questions": [
+      {
+        "text": "How many fire extinguishers are shown?",
+        "category": "object",
+        "spec": {
+          "kind": "count",
+          "object": "extinguisher"
+        },
+        "answer": 4,
+        "method": "scene object count"
+      },
+      {
+        "text": "Which exit is closest to Room L in a straight line?",
+        "category": "spatial",
+        "spec": {
+          "kind": "nearest",
+          "room": "Room L"
+        },
+        "answer": "Exit B",
+        "method": "Euclidean distance"
+      },
+      {
+        "text": "What is the shortest traversable route from Room K to Exit A? List every node in order. Break distance ties alphabetically by node sequence.",
+        "category": "route",
+        "spec": {
+          "kind": "route",
+          "start": "Room K",
+          "end": "Exit A"
+        },
+        "answer": [
+          "Room K",
+          "J17",
+          "J11",
+          "J10",
+          "J4",
+          "J3",
+          "J2",
+          "J1",
+          "J7",
+          "Exit A"
+        ],
+        "method": "Dijkstra and NetworkX distance cross-check"
+      },
+      {
+        "text": "Is the direct connection between J9 and J15 blocked?",
+        "category": "obstacle",
+        "spec": {
+          "kind": "blocked",
+          "a": "J9",
+          "b": "J15"
+        },
+        "answer": "Yes",
+        "method": "edge inspection"
+      },
+      {
+        "text": "How many open connections directly meet at J1?",
+        "category": "connectivity",
+        "spec": {
+          "kind": "degree",
+          "node": "J1"
+        },
+        "answer": 2,
+        "method": "open edge count"
+      },
+      {
+        "text": "Travel from Room C to Exit B via J5. List the shortest route for each leg, in order. Break ties alphabetically by node sequence.",
+        "category": "multistep",
+        "spec": {
+          "kind": "via",
+          "start": "Room C",
+          "end": "Exit B",
+          "via": "J5"
+        },
+        "answer": [
+          "Room C",
+          "J3",
+          "J4",
+          "J5",
+          "J11",
+          "J12",
+          "Exit B"
+        ],
+        "method": "Dijkstra per leg and NetworkX distance cross-check"
+      }
+    ]
+  }
+]

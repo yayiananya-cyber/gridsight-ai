@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+**/generated
+**/*.db
+**/*.tsbuildinfo
+.env
+.venv
+datasets
+reports
